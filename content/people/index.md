@@ -12,9 +12,9 @@ sections:
       #   Edit `user_groups` in each user's profile to add them to one or more of these groups.
       user_groups:
           - Professor 
-          - Current Postdoctoral Fellows and Research Assistant
+          - Current Postdoctoral Fellows
           - Current PhD Students  
-          - Alumni                  # 校友
+          - Research Assistant                  # 校友
     
       sort_by: Params.last_name     # 按姓氏排序
       sort_ascending: true          # 升序排列
