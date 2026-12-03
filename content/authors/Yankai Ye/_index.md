@@ -11,8 +11,8 @@ superuser: false
 
 # Role/position
 role: |
-  <br>Ph.D University of Science and Technology of China
-  <br>B.S. Huazhong University of Science and Technology
+  <br>M.S. University of Science and Technology of China
+  <br>B.Eng. (Hons) Huazhong University of Science and Technology
 
 # Organizations/Affiliations
 organizations:
@@ -71,5 +71,5 @@ user_groups:
   #- Alumni
 ---
 <br><br><br>
- - Hehe Gong received the B.S. degree from Northwestern Polytechnical University, Xi’an, China, in 2018, and his Ph. D. degree from Nanjing University, Nanjing, China, in 2023. From 2023 to 2025, he was a postdoctoral associate with the Center for Power Electronics Systems (CPES), Virginia Tech. He is currently a postdoctoral fellow in the Department of Electrical and Electronic Engineering at The University of Hong Kong. His research interests include power semiconductor devices, (ultra-)wide-bandgap semiconductor materials, and power device packaging. He has published over 60 journal articles and conference papers.
- - **Link:**[Google Scholar](https://scholar.google.com/citations?user=XujwvAMAAAAJ&hl=en&oi=ao)
+ - Yankai Ye received the B.Eng. (Hons) degree in Electronic Science and Technology from the School of Integrated Circuits, Huazhong University of Science and Technology, Wuhan, China, in 2023, and the M.S. degree in Electronic Science and Technology from the School of Integrated Circuits, University of Science and Technology of China, Hefei, China, in 2026. He is working toward the Ph.D. degree with the Department of Electrical and Computer Engineering, the University of Hong Kong, Hong Kong SAR, China. His current research interests focus on the fabrication, characterization, robustness, and reliability of wide-bandgap power devices.
+ - **Link:**[Google Scholar](https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AKCpqFyrQzxd2r15LEc-1D3otQ4ypSlwxcXhPZ9j-YN9b8qo9C_WRHaiMnnypFxVcCwRuz9dWkMYFHuwsbSvRA&user=heDSeXMAAAAJ)
