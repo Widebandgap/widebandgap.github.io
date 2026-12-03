@@ -11,7 +11,7 @@ superuser: false
 
 # Role/position
 role: |
-  <br>B.S. Changchun University of Science and Technology
+  <br>B.S. Changchun University of Science and Technology 
 
 # Organizations/Affiliations
 organizations:
