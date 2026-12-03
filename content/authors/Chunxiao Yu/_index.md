@@ -65,9 +65,9 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - Current PhD Students
+  #- Current PhD Students
   #- Current Postdoctoral Fellows
-  #- Research Assistant
+  - Research Assistant
 ---
 <br><br><br>
  - Chunxiao Yu received the B.S. degree from Changchun University of Science and Technology, China, in 2022. She is currently a Ph.D. candidate at Xidian University, China, and a Research Assistant in the Department of Electrical and Electronic Engineering at the University of Hong Kong. Her research interests include the performance and reliability of wide-bandgap power devices and circuits, with a particular focus on Ga2O3-based devices and reliability under electrical and extreme environmental stresses.
