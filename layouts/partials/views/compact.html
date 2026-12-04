@@ -71,8 +71,9 @@
     {{ $resource := partial "blox-core/functions/get_featured_image.html" $item }}
     {{ with $resource }}
       {{ $image := . }}
-      {{ if eq $item.Type "event" }}
-        {{/* Keep up to 4x the displayed width for sharp high-DPI talk thumbnails. */}}
+      {{ $high_resolution_thumbnail := in (slice "event" "publication") $item.Type }}
+      {{ if $high_resolution_thumbnail }}
+        {{/* Keep up to 4x the displayed width for sharp high-DPI talk and publication thumbnails. */}}
         {{ if ne $image.MediaType.SubType "gif" }}
           {{ if gt $image.Width 600 }}
             {{ $image = $image.Resize "600x webp q95" }}
@@ -86,7 +87,7 @@
       {{ end }}
       <a href="{{$link}}" {{ $target | safeHTMLAttr }}>
         <img src="{{ $image.RelPermalink }}" height="{{ $image.Height }}" width="{{ $image.Width }}"
-            {{ if eq $item.Type "event" }}style="width: 150px; height: auto;"{{ end }}
+            {{ if $high_resolution_thumbnail }}style="width: 150px; height: auto;"{{ end }}
             alt="{{ $item.Title }}" loading="lazy">
       </a>
     {{end}}
