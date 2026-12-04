@@ -11,6 +11,7 @@ superuser: false
 
 # Role/position
 role: |
+  <br>Postdoc University of Hong Kong 
   <br>Ph.D Hunan University
   <br>B.S. Anhui University 
 
@@ -67,8 +68,8 @@ email: ''
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
   #- Current PhD Students
-  - Current Postdoctoral Fellows
-  #- Alumni
+  #- Current Postdoctoral Fellows
+  - Alumni
 ---
 <br><br><br>
  - Hengyu Yu (Member, IEEE) received the B.S. degree in Electrical Engineering from the School of Electrical Engineering and Automation, Anhui University, Hefei, China, in 2018, and the Ph.D. degree in Electrical Engineering from the College of Electrical and Information Engineering, Hunan University, Changsha, China, in 2023. From 2023 to 2025, he was a postdoctoral Scholar with the Department of Electrical and Computer Engineering at The Ohio State University, USA. He is currently a postdoctoral fellow in the Department of Electrical and Electronic Engineering at The University of Hong Kong, China. He has been a Wide Bandgap Electronics Lab member since 2026 pursuing his research interests of the design and optimization of Silicon Carbide power devices, the reliability and ruggedness of power semiconductor devices, and the application of Silicon Carbide MOSFETs in power electronics.
