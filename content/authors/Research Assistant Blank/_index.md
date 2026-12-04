@@ -1,34 +1,17 @@
 ---
-
 title: Research Assistant Blank
 
-
-
 authors:
-
-&#x20; - Research Assistant Blank
-
-
+  - Research Assistant Blank
 
 superuser: false
 
-
-
 role: |
+  <br>Research Assistant
+  <br>B.S. MIT!!
 
-&#x20; <br>Research Assistant
-
-&#x20; <br>B.S. MIT
-
-
-
-user\_groups:
-
-&#x20; - Research Assistant
-
-\---
-
-
-
+user_groups:
+  - Research Assistant
+---
 Hola! I am inevitable!
 
