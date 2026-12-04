@@ -1,4 +1,4 @@
-\---
+---
 
 title: Research Assistant Blank
 
