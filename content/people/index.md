@@ -14,7 +14,8 @@ sections:
           - Professor 
           - Current Postdoctoral Fellows
           - Current PhD Students  
-          - Research Assistant                  # 校友
+          - Research Assistant
+          - Alumni
     
       sort_by: Params.last_name     # 按姓氏排序
       sort_ascending: true          # 升序排列
